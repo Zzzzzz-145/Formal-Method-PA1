@@ -1,0 +1,2 @@
+yes | pysmt-install --msat
+yes | pysmt-install --z3

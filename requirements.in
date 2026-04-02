@@ -1,0 +1,7 @@
+astpretty
+astunparse
+numpy
+graphviz
+matplotlib~=3.3
+pysmt
+jupyter
